@@ -1,0 +1,30 @@
+jogcost  prometheus/prometheus  (public repo)
+Sample: 2026-12-30 18:42 to 2027-01-01 15:04 UTC, 1.8 days, 500 of 1266 runs, 3005 jobs. ESTIMATE: sample x 16.2 to reach 30 days.
+PUBLIC REPO: GitHub standard runners are free here. Every dollar figure below is the private-repo equivalent at list price.
+Public repos get 4 vCPU Linux and Windows runners; the private 2 vCPU equivalent priced here would run slower, so private minutes would be higher.
+WARNING: sample is under 7 days, so the weekday/weekend mix can skew the monthly figure.
+
+Monthly cost at list price, before free minutes (prices checked 2027-01-01)
+              runner  jobs  run min  GitHub-billed min     GitHub       Jog  Blacksmith
+    Linux x64 2 vCPU  2419    13817              15237  $1,483.44   $269.04     $896.81
+  Windows x64 2 vCPU    87     1419               1462    $237.23       n/a     $184.23
+               total  2506    15236              16699  $1,720.67  $269.04*   $1,081.03
+n/a = no runner of that size is published by that vendor, or GitHub does not bill it. * = excludes jobs on runners that vendor does not price.
+Like for like, Jog: on the runners it prices, GitHub costs $1,483.44 a month and Jog costs $269.04 (82% less).
+Like for like, Blacksmith: on the runners it prices, GitHub costs $1,720.67 a month and Blacksmith costs $1,081.03 (37% less).
+Blacksmith billing rounding is not published. Above assumes per-second billing; if it rounds each job up to a whole minute it would be $1,178.75.
+
+Workflows that cost most (monthly, GitHub list price)
+                          workflow  jobs  run min     GitHub       Jog  Blacksmith
+                                CI  2234    15098  $1,689.23  $266.34*   $1,072.05
+               Check release notes   104        9     $10.13     $0.18       $0.61
+  Scorecards supply-chain security    89       49      $9.05     $0.95       $3.16
+       Running Copilot Code Review    13       37      $4.19     $0.71       $2.38
+                       govulncheck    23       21      $3.21     $0.42       $1.39
+
+Left out: 483 skipped jobs, 16 unfinished (queued or running), 0 with no run time, 0 repeat rows. Counted: 0 jobs from re-run attempts (GitHub bills them).
+Rounding: GitHub rounds each job up to a whole minute; Jog bills each job by the second, price rounded up to a millionth of a dollar.
+Speed, vendor claims only: Blacksmith says 2x faster than GitHub's runners (its own estimate, https://blacksmith.sh/pricing). Jog publishes no speed figure.
+Not included: free minutes, cache and storage, larger-runner labels jogcost cannot identify, Jog Max.
+
+GitHub API: 506 requests, rate limit remaining 4528.

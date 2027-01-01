@@ -1,0 +1,5 @@
+window start 2026-12-25T15:06:52Z  runs 239  jobs 354  skipped 0  unfinished 1  zero 0
+actions_linux                jobs   270  run min     5970  billed min   6094  sample GitHub $  36.5640
+actions_windows              jobs    83  run min     2111  billed min   2148  sample GitHub $  21.4800
+sample GitHub total $58.0440
+hand-check monthly (x4.2857): Jog linux $30.70  Blacksmith linux+windows $174.72  if rounded up $178.11

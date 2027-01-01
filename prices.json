@@ -1,0 +1,136 @@
+{
+  "checked": "2027-01-01",
+  "sources": {
+    "blacksmith": "https://blacksmith.sh/pricing",
+    "github": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+    "github_labels": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+    "jog": "https://usejog.com/pricing.md"
+  },
+  "github": {
+    "actions_linux": "0.006",
+    "actions_linux_arm": "0.005",
+    "actions_linux_slim": "0.002",
+    "actions_macos": "0.062",
+    "actions_windows": "0.010",
+    "actions_windows_arm": "0.010",
+    "linux_16_core": "0.042",
+    "linux_16_core_arm": "0.026",
+    "linux_2_core_advanced": "0.006",
+    "linux_2_core_arm": "0.005",
+    "linux_32_core": "0.082",
+    "linux_32_core_arm": "0.050",
+    "linux_4_core": "0.012",
+    "linux_4_core_arm": "0.008",
+    "linux_4_core_gpu": "0.052",
+    "linux_64_core": "0.162",
+    "linux_64_core_arm": "0.098",
+    "linux_8_core": "0.022",
+    "linux_8_core_arm": "0.014",
+    "linux_96_core": "0.252",
+    "macos_l": "0.077",
+    "macos_xl": "0.102",
+    "windows_16_core": "0.082",
+    "windows_16_core_arm": "0.050",
+    "windows_2_core_arm": "0.008",
+    "windows_32_core": "0.162",
+    "windows_32_core_arm": "0.098",
+    "windows_4_core": "0.022",
+    "windows_4_core_arm": "0.014",
+    "windows_4_core_gpu": "0.102",
+    "windows_64_core": "0.322",
+    "windows_64_core_arm": "0.194",
+    "windows_8_core": "0.042",
+    "windows_8_core_arm": "0.026",
+    "windows_96_core": "0.552"
+  },
+  "jog": {
+    "16": "0.0088",
+    "2": "0.0012",
+    "32": "0.0176",
+    "4": "0.0024",
+    "8": "0.0044"
+  },
+  "blacksmith": {
+    "linux_arm": {
+      "16": "0.02",
+      "2": "0.0025",
+      "32": "0.04",
+      "4": "0.005",
+      "8": "0.01"
+    },
+    "linux_x64": {
+      "16": "0.032",
+      "2": "0.004",
+      "32": "0.064",
+      "4": "0.008",
+      "8": "0.016"
+    },
+    "windows_x64": {
+      "16": "0.064",
+      "2": "0.008",
+      "32": "0.128",
+      "4": "0.016",
+      "8": "0.032"
+    }
+  },
+  "blacksmith_speedup_claim": "2",
+  "classes": {
+    "linux-1": {
+      "name": "Linux x64 1 vCPU",
+      "sku": "actions_linux_slim",
+      "arch": "linux_x64",
+      "vcpus": 1
+    },
+    "linux-2": {
+      "name": "Linux x64 2 vCPU",
+      "sku": "actions_linux",
+      "arch": "linux_x64",
+      "vcpus": 2
+    },
+    "linux-2-arm": {
+      "name": "Linux arm64 2 vCPU",
+      "sku": "actions_linux_arm",
+      "arch": "linux_arm",
+      "vcpus": 2
+    },
+    "macos": {
+      "name": "macOS 3-4 core",
+      "sku": "actions_macos",
+      "arch": "macos",
+      "vcpus": 3
+    },
+    "windows-2": {
+      "name": "Windows x64 2 vCPU",
+      "sku": "actions_windows",
+      "arch": "windows_x64",
+      "vcpus": 2
+    },
+    "windows-2-arm": {
+      "name": "Windows arm64 2 vCPU",
+      "sku": "actions_windows_arm",
+      "arch": "windows_arm",
+      "vcpus": 2
+    }
+  },
+  "labels": {
+    "macos-15": "macos",
+    "macos-15-intel": "macos",
+    "macos-26": "macos",
+    "macos-26-intel": "macos",
+    "macos-latest": "macos",
+    "ubuntu-22.04": "linux-2",
+    "ubuntu-22.04-arm": "linux-2-arm",
+    "ubuntu-24.04": "linux-2",
+    "ubuntu-24.04-arm": "linux-2-arm",
+    "ubuntu-26.04": "linux-2",
+    "ubuntu-26.04-arm": "linux-2-arm",
+    "ubuntu-latest": "linux-2",
+    "ubuntu-slim": "linux-1",
+    "windows-11-arm": "windows-2-arm",
+    "windows-11-vs2026-arm": "windows-2-arm",
+    "windows-2022": "windows-2",
+    "windows-2025": "windows-2",
+    "windows-2025-vs2026": "windows-2",
+    "windows-latest": "windows-2"
+  }
+}

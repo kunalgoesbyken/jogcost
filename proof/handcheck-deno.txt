@@ -1,0 +1,10 @@
+window start 2026-12-25T15:11:49Z  runs 173  jobs 3734  skipped 66  unfinished 0  zero 67
+actions_linux                jobs  1332  run min     6103  billed min   7038  sample GitHub $  42.2280
+actions_linux_arm            jobs   456  run min     2006  billed min   2254  sample GitHub $  11.2700
+actions_macos                jobs   870  run min    13843  billed min  14296  sample GitHub $ 886.3520
+actions_windows              jobs   505  run min     4437  billed min   4707  sample GitHub $  47.0700
+unpriced:ubuntu-24.04-arm64-xl jobs    19  run min      981  billed min    991  sample GitHub $   0.0000
+unpriced:windows-11-arm      jobs   400  run min     4820  billed min   5044  sample GitHub $   0.0000
+unpriced:windows-2022-xl     jobs    19  run min     1176  billed min   1182  sample GitHub $   0.0000
+sample GitHub total $986.9200
+finished
