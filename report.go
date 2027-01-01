@@ -103,7 +103,7 @@ func analyse(p *Prices, jobs []job) *report {
 		}
 		seen[j.ID] = true
 		secs := int64(j.CompletedAt.Sub(*j.StartedAt).Seconds())
-		if secs <= 0 {
+		if secs <= 0 || j.RunnerName == "" {
 			r.skips.noTime++
 			continue
 		}
@@ -232,7 +232,7 @@ func printReport(p *Prices, in sample, r *report) {
 	tw.Flush()
 
 	s := r.skips
-	fmt.Printf("\nLeft out: %d skipped jobs, %d unfinished (queued or running), %d with no run time, %d repeat rows. Counted: %d jobs from re-run attempts (GitHub bills them).\n",
+	fmt.Printf("\nLeft out: %d skipped jobs, %d unfinished (queued or running), %d that never ran, %d repeat rows. Counted: %d jobs from re-run attempts (GitHub bills them).\n",
 		s.skipped, s.unfinished, s.noTime, s.dup, s.rerun)
 	fmt.Println("Rounding: GitHub rounds each job up to a whole minute; Jog bills each job by the second, price rounded up to a millionth of a dollar.")
 	fmt.Printf("Speed, vendor claims only: Blacksmith says %sx faster than GitHub's runners (its own estimate, %s). Jog publishes no speed figure.\n",

@@ -43,6 +43,7 @@ type job struct {
 	Name         string     `json:"name"`
 	Status       string     `json:"status"`
 	Conclusion   string     `json:"conclusion"`
+	RunnerName   string     `json:"runner_name"`
 	StartedAt    *time.Time `json:"started_at"`
 	CompletedAt  *time.Time `json:"completed_at"`
 	Labels       []string   `json:"labels"`
