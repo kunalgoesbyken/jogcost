@@ -2,6 +2,10 @@
 
 Prices a GitHub repo's real Actions history on GitHub-hosted runners, [Jog](https://usejog.com) and Blacksmith. Jog's own cost page is a calculator where you type the job times in; this reads them from the repo.
 
+![jogcost running](demo.gif)
+
+Replay of a real run with the waiting time cut. [Video with pause](demo.mp4).
+
 An independent project, not made by Jog.
 
 ```
